@@ -2,21 +2,32 @@
   "name": "contactbook-backend",
   "version": "1.0.0",
   "main": "index.js",
- "scripts": {
-  "start": "nodemon server.js"
-},
+  "scripts": {
+    "start": "node server.js",
+  "dev": "nodemon server.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^5.1.0"
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0"
   },
   "devDependencies": {
     "eslint": "^9.36.0",
     "eslint-config-prettier": "^10.1.8",
     "nodemon": "^3.1.10",
     "prettier": "^3.6.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quyendc21v7n556/Cai-dat-du-an.git"
+  },
+  "bugs": {
+    "url": "https://github.com/quyendc21v7n556/Cai-dat-du-an/issues"
+  },
+  "homepage": "https://github.com/quyendc21v7n556/Cai-dat-du-an#readme",
+  "description": ""
 }

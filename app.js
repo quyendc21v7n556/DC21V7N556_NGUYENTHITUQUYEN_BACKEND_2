@@ -13,7 +13,7 @@ app.get("/", (req, res) => {
 });
 
 // import và dùng routes
-const contactsRouter = require("./app/routes/contact.route");
+const contactsRouter = require("./app/routes/contact.routes");
 app.use("/api/contacts", contactsRouter);
 
 // handle 404 response
